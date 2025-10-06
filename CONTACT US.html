@@ -1,0 +1,103 @@
+<!DOCTYPE HTML>
+<HTML>
+<HEAD>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title> HP ORNAMENTAL FISH AQUARIUM </title>
+	<link rel="stylesheet" href="HPstyle.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</HEAD>
+<BODY>
+	<section class="sub-header">
+		<nav>
+			<div class="nav-links" id="navLinks">
+			  <i class="fa fa-times" onclick="hideMenu()"></i>
+
+			  <ul>
+				<li> <a href="homepage.html"> HOME </a></li>
+				<li> <a href="ABOUT.HTML"> ABOUT </a></li>
+				<li> <a href="products.html"> PRODUCTS </a></li>
+				<li> <a href="CARING.HTML"> LOOK AFTER</a></li>
+				<li> <a href="CONTACT US.html">CONTACT US </a></li>
+			  </ul>
+			</div>
+				<i class="fa fa-bars" onclick="ShowMenu()"></i>
+		</nav>
+		<h1> CONTACT US</h1>				
+	</section>
+	
+<!-----------------------------------------------------------------------------CONTACT US------------------------------------------------------------------------------------>
+
+	<Section class="location">
+	<div class="row">
+			<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15848.037235717666!2d80.05282095!3d6.768718!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae24c5623361581%3A0xdbc5f5b3cf209e74!2sKahatapitiya!5e0!3m2!1sen!2slk!4v1699190488873!5m2!1sen!2slk" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+			<div class="contact-col">
+					<div>
+						<i class="fa fa-home"></i>
+						<span>
+							<h5> 197/1,Kahatapitiya,<br>Kananavila,Horana</h5>
+						</span>
+					</div>
+						
+					<div>
+						<i class="fa fa-phone"></i>
+						<span>
+							<h5> 076268710</h5>
+							<p> Monday to Saturday, 9AM to 5PM</p>
+						</span>
+					</div>	
+					
+					<div>
+						<i class="fa fa-envelope"></i>
+						<span>
+							<h5> info@hpaquariums.lk</h5>
+							<p> Email us your Query </p>
+						</span>
+					</div>
+			</div>
+			<div class="contact-col">
+					<form acton=""  >
+						<input type="text" name="name"  placeholder="Enter your name" required>
+						<input type="email" name="email" placeholder="Enter your Email" required>
+						<input type="text" name="phno" placeholder="Enter your phone number" required>
+						<textarea rows="8" name="Message" placeholder="Massage" required></textarea>
+						<button type="submit" class="hero-btn red-btn"> Send Message </button>
+					</form>
+			</div>
+	</div>
+			
+	</section>
+	
+<!-------------------------------FOOTER------------------------------------------------->
+
+	<Section class="footer">
+			<h4>HP ORNAMENTAL FISH AQUARIUM</h4>
+			<p> We are committed to providing you with the best service in the ornamental fish trade.</p>
+			<div class="icons">
+				<i class="fa-brands fa-facebook"> </i>
+				<i class="fa-brands fa-whatsapp"></i>
+				<i class="fa-brands fa-linkedin"> </i>
+				<i class="fa-brands fa-instagram"></i>
+				
+
+			</div>
+		
+	</Section>
+	
+	
+<!-------- JavaScript for toggle menu------->
+
+	<script>
+		var navLinks = document.getElementById("navLinks");
+
+		function ShowMenu(){
+				     navLinks.style.right="0";
+				   }
+
+		
+		function hideMenu(){
+				     navLinks.style.right="-200px";
+				   }
+	</script>
+</BODY>
+</HTML> 

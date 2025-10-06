@@ -1,0 +1,76 @@
+<!DOCTYPE HTML>
+<HTML><meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<HEAD>
+		<title> HP ORNAMENTAL FISH AQUARIUM </title>
+	<link rel="stylesheet" href="HPstyle.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</HEAD>
+<BODY>
+	<section class="sub-header">
+		<nav>
+			<div class="nav-links" id="navLinks">
+			  <i class="fa fa-times" onclick="hideMenu()"></i>
+
+			  <ul>
+				<li> <a href="homepage.html"> HOME </a></li>
+				<li> <a href="ABOUT.HTML"> ABOUT </a></li>
+				<li> <a href="products.html">  PRODUCTS </a></li>
+				<li> <a href="CARING.HTML"> LOOK AFTER</a></li>
+				<li> <a href="CONTACT US.html">CONTACT US </a></li>
+			  </ul>
+			</div>
+				<i class="fa fa-bars" onclick="ShowMenu()"></i>
+		</nav>
+		<h1> ABOUT US</h1>				
+	</section>
+	
+<!-----------------------------------------------------------------------------ABOUT US CONTENT-------------------------------------------------------------------------------------->
+
+	<Section class="about-us">
+		<div class="row">
+				<div class="about-col">
+							<h1> The Best Pet From Us To You</h1>
+							<p> The HP brand is a trading center that provides the most attractive and quality ornamental fishes required for ornamental fish breeders, as well as high quality fish tanks and ornamental items as well as fish food and nutients.Also, weare ready to provide you with necessary solutions for the various problems you face in taking care of your pets as well as counseling for the same.</p>
+							
+							<br>
+							<a href="CONTACT US.html" class="hero-btn red-btn">Contact Now </a>
+				</div>
+				<div class="about-col">
+							<img src="HP1.jpg"> </img>
+				</div>
+		</div>
+	</Section>
+	
+<!-------------------------------FOOTER------------------------------------------------->
+
+	<Section class="footer">
+			<h4> HP ORNAMENTAL FISH AQUARIUM </h4>
+			<p> We are committed to providing you with the best service in the ornamental fish trade.</p>
+			<div class="icons">
+				<i class="fa-brands fa-facebook"> </i>
+				<i class="fa-brands fa-whatsapp"></i>
+				<i class="fa-brands fa-linkedin"> </i>
+				<i class="fa-brands fa-instagram"></i>
+				
+
+			</div>		
+	</Section>
+	
+	
+<!-------- JavaScript for toggle menu------->
+
+	<script>
+		var navLinks = document.getElementById("navLinks");
+
+		function ShowMenu(){
+				     navLinks.style.right="0";
+				   }
+
+		
+		function hideMenu(){
+				     navLinks.style.right="-200px";
+				   }
+	</script>
+</BODY>
+</HTML> 
